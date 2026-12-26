@@ -1,33 +1,33 @@
 {
   "source": "Tankathon 2027 NFL Draft Big Board",
   "sourceUrl": "https://www.tankathon.com/nfl/big-board",
-  "checked": "2026-12-25T17:42:17Z",
-  "boardSize": 173,
+  "checked": "2026-12-26T16:50:36Z",
+  "boardSize": 174,
   "players": {
     "Lance Heard": {
-      "rank": 31,
+      "rank": 30,
       "pos": "OT",
       "url": "https://www.tankathon.com/nfl/players/lance-heard"
     },
     "Tavion Gadson": {
-      "rank": 82,
+      "rank": 80,
       "pos": "DL",
       "url": "https://www.tankathon.com/nfl/players/tavion-gadson"
     },
-    "Willie Rodriguez": {
-      "rank": 145,
-      "pos": "TE",
-      "url": "https://www.tankathon.com/nfl/players/willie-rodriguez"
+    "Coleton Price": {
+      "rank": 138,
+      "pos": "IOL",
+      "url": "https://www.tankathon.com/nfl/players/coleton-price"
     },
     "Mi'Qui. Humphrey-Grace": {
-      "rank": 147,
+      "rank": 141,
       "pos": "EDGE",
       "url": "https://www.tankathon.com/nfl/players/mi-quise-humphrey-grace"
     },
-    "Coleton Price": {
-      "rank": 149,
-      "pos": "IOL",
-      "url": "https://www.tankathon.com/nfl/players/coleton-price"
+    "Willie Rodriguez": {
+      "rank": 147,
+      "pos": "TE",
+      "url": "https://www.tankathon.com/nfl/players/willie-rodriguez"
     }
   }
 }
